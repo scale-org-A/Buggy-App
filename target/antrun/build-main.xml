@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="maven-antrun-" default="main">
+  <target name="main">
+    <mkdir dir="logs" />
+    <copy file="/Users/kartikkumar/Documents/easybuggy-vulnerable-application-main/src/main/resources/messages_en.properties" tofile="/Users/kartikkumar/Documents/easybuggy-vulnerable-application-main/target/classes/messages.properties" />
+    <copy file="/Users/kartikkumar/Documents/easybuggy-vulnerable-application-main/src/main/resources/indexpage_en.properties" tofile="/Users/kartikkumar/Documents/easybuggy-vulnerable-application-main/target/classes/indexpage.properties" />
+    <delete file="/Users/kartikkumar/Documents/easybuggy-vulnerable-application-main/target/classes/org/t246osslab/easybuggy/core/utils/DeleteClassWhileMavenBuild.class" />
+  </target>
+</project>
